@@ -9,6 +9,7 @@ function App() {
   return (
     <div className="App">
       <h1>Welcome to my project</h1>
+      <p>Practice React project for git pages without git actions</p>
     </div>
   )
 }
